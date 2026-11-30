@@ -41,8 +41,48 @@ me.say_hi()
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Claude](https://shields.io)
+![OpenAI](https://shields.io)
 
 </div>
+
+<details>
+<summary><b>⚡ My AI Agent Setup (Claude Code Planner + Codex MCP Executor)</b></summary>
+<br/>
+
+Bộ cấu hình tự động hóa luồng **Claude Code** (lên kế hoạch, nghiên cứu, phân tích) điều phối **Codex CLI** qua MCP (triển khai code, TDD, Python, Godot, Reverse Engineering):
+
+```powershell
+# 0. Clean old skills
+Remove-Item -Recurse -Force "\$env:USERPROFILE\.claude\skills\*", "\(env:USERPROFILE\.agents\skills\*", "\)env:USERPROFILE\.codex\skills\*" -ErrorAction SilentlyContinue
+
+# 1. Plan & Orchestration -> Claude Code
+npx --yes skills add obra/superpowers --agent claude-code --skill using-superpowers brainstorming writing-plans dispatching-parallel-agents --yes
+npx --yes skills add wshobson/agents --agent claude-code --skill architecture-patterns architecture-decision-records before-you-build context-driven-development task-coordination-strategies --yes
+
+# 2. Coding, TDD & Debugging -> Codex
+npx --yes skills add obra/superpowers --agent codex --skill test-driven-development systematic-debugging verification-before-completion --yes
+
+# 3. Python Modern Stack -> Codex
+npx --yes skills add wshobson/agents --agent codex --skill uv-package-manager python-code-style python-type-safety python-testing-patterns python-project-structure python-error-handling async-python-patterns --yes
+
+# 4. UI/UX Design -> Both Claude Code & Codex
+npx --yes skills add anthropics/skills --agent claude-code --agent codex --skill frontend-design --yes
+npx --yes skills add wshobson/agents --agent claude-code --agent codex --skill design-system-patterns interaction-design visual-design-foundations responsive-design --yes
+
+# 5. Game Dev (Godot 4.x) -> Codex
+npx --yes skills add wshobson/agents --agent codex --skill godot-gdscript-patterns --yes
+
+# 6. Reverse Engineering (Ghidra + Binary/Protocol) -> Both Claude Code & Codex
+npx --yes skills add ByteLandTechnology/headless-ghidra --agent claude-code --agent codex --skill '*' --yes
+npx --yes skills add wshobson/agents --agent claude-code --agent codex --skill binary-analysis-patterns anti-reversing-techniques protocol-reverse-engineering memory-forensics --yes
+
+# 7. Register Codex MCP globally & Verify
+claude mcp add --scope user codex -- codex mcp-server
+npx --yes skills list
+```
+
+</details>
 
 ---
 
@@ -93,4 +133,3 @@ me.say_hi()
 ![Snake animation](https://raw.githubusercontent.com/Myozz/Myozz/output/github-snake-dark.svg)
 
 </div>
-
