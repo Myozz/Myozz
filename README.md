@@ -57,7 +57,7 @@ Skills for **Claude Code** (plan, research, analysis) and **Codex CLI** over Cla
 Remove-Item -Recurse -Force "\$env:USERPROFILE\.claude\skills\*", "\(env:USERPROFILE\.agents\skills\*", "\)env:USERPROFILE\.codex\skills\*" -ErrorAction SilentlyContinue
 
 # 1. Plan & Orchestration -> Claude Code
-npx --yes skills add obra/superpowers --agent claude-code --skill using-superpowers brainstorming writing-plans dispatching-parallel-agents --yes
+npx --yes skills add obra/superpowers --agent claude-code --skill using-superpowers brainstorming writing-plans dispatching-parallel-agents finishing-a-development-branch --yes
 npx --yes skills add wshobson/agents --agent claude-code --skill architecture-patterns architecture-decision-records before-you-build context-driven-development task-coordination-strategies --yes
 
 # 2. Coding, TDD & Debugging -> Codex
