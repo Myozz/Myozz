@@ -50,7 +50,7 @@ me.say_hi()
 <summary><b>⚡ My AI Agent Setup (Claude Code Planner + Codex MCP Executor)</b></summary>
 <br/>
 
-Bộ cấu hình tự động hóa luồng **Claude Code** (lên kế hoạch, nghiên cứu, phân tích) điều phối **Codex CLI** qua MCP (triển khai code, TDD, Python, Godot, Reverse Engineering):
+Skills for **Claude Code** (plan, research, analysis) and **Codex CLI** over Claude MCP (coding, reverse engineering):
 
 ```powershell
 # 0. Clean old skills
