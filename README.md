@@ -77,8 +77,10 @@ npx --yes skills add wshobson/agents --agent codex --skill godot-gdscript-patter
 npx --yes skills add ByteLandTechnology/headless-ghidra --agent claude-code --agent codex --skill '*' --yes
 npx --yes skills add wshobson/agents --agent claude-code --agent codex --skill binary-analysis-patterns anti-reversing-techniques protocol-reverse-engineering memory-forensics --yes
 
-# 7. Register Codex MCP globally & Verify
-claude mcp add --scope user codex -- codex mcp-server
+# 7. Testing Skills for Subagents
+npx --yes skills add obra/superpowers --agent gemini-cli --agent opencode --skill test-driven-development systematic-debugging verification-before-completion --yes
+npx --yes skills add wshobson/agents --agent gemini-cli --agent opencode --skill python-testing-patterns --yes
+
 npx --yes skills list
 ```
 
