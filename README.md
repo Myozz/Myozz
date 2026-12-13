@@ -74,8 +74,9 @@ npx --yes skills add wshobson/agents --agent claude-code --agent codex --skill d
 npx --yes skills add wshobson/agents --agent codex --skill godot-gdscript-patterns --yes
 
 # 6. Reverse Engineering (Ghidra + Binary/Protocol) -> Both Claude Code & Codex
-npx --yes skills add ByteLandTechnology/headless-ghidra --agent claude-code --agent codex --skill '*' --yes
+npx --yes skills add ByteLandTechnology/headless-ghidra --agent claude-code --agent codex --skill * --yes
 npx --yes skills add wshobson/agents --agent claude-code --agent codex --skill binary-analysis-patterns anti-reversing-techniques protocol-reverse-engineering memory-forensics --yes
+npx rea-agents setup
 
 # 7. Testing Skills for Subagents
 npx --yes skills add obra/superpowers --agent gemini-cli --agent opencode --skill test-driven-development systematic-debugging verification-before-completion --yes
