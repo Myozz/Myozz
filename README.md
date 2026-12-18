@@ -50,7 +50,7 @@ me.say_hi()
 <summary><b>⚡ My AI Agent Setup (Claude Code Planner + Codex MCP Executor)</b></summary>
 <br/>
 
-Skills for **Claude Code** (plan, research, analysis) and **Codex CLI** over Claude MCP (coding, reverse engineering):
+Skills for **Codex Agent**:
 
 ```powershell
 # 0. Clean old skills
@@ -69,6 +69,8 @@ npx --yes skills add wshobson/agents --agent codex --skill uv-package-manager py
 # 4. UI/UX Design -> Both Claude Code & Codex
 npx --yes skills add anthropics/skills --agent claude-code --agent codex --skill frontend-design --yes
 npx --yes skills add wshobson/agents --agent claude-code --agent codex --skill design-system-patterns interaction-design visual-design-foundations responsive-design --yes
+npx skills add oil-oil/oil-ui -a codex
+npx skills add full-stack-skills/tauri-skills -a codex
 
 # 5. Game Dev (Godot 4.x) -> Codex
 npx --yes skills add wshobson/agents --agent codex --skill godot-gdscript-patterns --yes
